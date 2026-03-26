@@ -1,0 +1,31 @@
+
+> br-imobiliaria@0.1.0 build
+> next build
+
+ÔÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\robso\.gemini\antigravity\scratch\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\robso\.gemini\antigravity\scratch\br-imobiliaria\package-lock.json
+
+Ôû▓ Next.js 16.2.1 (Turbopack)
+
+ÔÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Ô£ô Compiled successfully in 6.1s
+  Running TypeScript ...
+Failed to type check.
+
+./app/admin/imoveis/[id]/page.tsx:13:49
+Type error: Type '{ children: Element; variant: "outline"; size: "icon"; asChild: true; }' is not assignable to type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+  Property 'asChild' does not exist on type 'IntrinsicAttributes & ButtonProps & VariantProps<(props?: (ConfigVariants<{ variant: { default: string; outline: string; secondary: string; ghost: string; destructive: string; link: string; }; size: { ...; }; }> & ClassProp) | undefined) => string>'.
+
+  11 |       <div className="flex justify-between items-center mb-6">
+  12 |         <div className="flex items-center gap-4">
+> 13 |           <Button variant="outline" size="icon" asChild>
+     |                                                 ^
+  14 |             <Link href="/admin/imoveis"><ArrowLeft className="h-4 w-4" /></Link>
+  15 |           </Button>
+  16 |           <h1 className="text-3xl font-bold">Editar Im├│vel ({id.toUpperCase()})</h1>
+Next.js build worker exited with code: 1 and signal: null

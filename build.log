@@ -1,0 +1,29 @@
+
+> br-imobiliaria@0.1.0 build
+> next build
+
+ÔÜá Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\robso\.gemini\antigravity\scratch\package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * C:\Users\robso\.gemini\antigravity\scratch\br-imobiliaria\package-lock.json
+
+Ôû▓ Next.js 16.2.1 (Turbopack)
+
+ÔÜá The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+Ô£ô Compiled successfully in 5.9s
+  Running TypeScript ...
+  Finished TypeScript in 8.8s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/17) ...
+Error occurred prerendering page "/admin/imoveis/novo". Read more: https://nextjs.org/docs/messages/prerender-error
+Error: Attempted to call buttonVariants() from the server but buttonVariants is on the client. It's not possible to invoke a client function from the server, it can only be rendered as a Component or passed to props of a Client Component.
+    at <unknown> (C:\Users\robso\.gemini\antigravity\scratch\br-imobiliaria\.next\server\chunks\ssr\[root-of-the-server]__045v1um._.js:1:1940)
+    at j (C:\Users\robso\.gemini\antigravity\scratch\br-imobiliaria\.next\server\chunks\ssr\[root-of-the-server]__045v1um._.js:1:7469)
+    at stringify (<anonymous>) {
+  digest: '3274560558'
+}
+Export encountered an error on /admin/imoveis/novo/page: /admin/imoveis/novo, exiting the build.
+Ô¿» Next.js build worker exited with code: 1 and signal: null
